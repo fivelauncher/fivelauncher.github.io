@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-17T12:10:06Z",
+ "generated": "2026-12-09T17:58:53Z",
  "source": "meta.fabricmc.net + maven.fabricmc.net",
  "loaders": [
   "0.20.1",
@@ -7,6 +7,7 @@
   "0.19.5"
  ],
  "games": [
+  "26.4",
   "26.3",
   "26.2",
   "26.1.2",
